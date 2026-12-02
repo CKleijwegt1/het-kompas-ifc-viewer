@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-02T10:16:04.620Z",
+  "title": "Het Kompas – IFC Viewer",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-02T10-13-24-470bd430-e02f-4cd6-b898-3df8a5b14ffd/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "scene.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://esrinederland.maps.arcgis.com",
+  "appId": "FwLUcu8yDUyJNZYE",
+  "deploymentUrl": "https://ckleijwegt1.github.io/het-kompas-ifc-viewer/"
+}

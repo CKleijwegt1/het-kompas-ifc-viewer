@@ -1,0 +1,346 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-02T10:13:24.283Z",
+  "item": {
+    "title": "Het Kompas – IFC Viewer",
+    "subtitle": "Plaats IFC-modellen in de 3D-scene"
+  },
+  "map": {
+    "type": "webscene",
+    "path": "./scene.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "immersive",
+    "showHeader": true,
+    "theme": {
+      "mode": "light",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "survey",
+        "name": "Survey",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "18fa3c84d942834497017325f19766580bbca71f03ddfc98474722bcc1020f1e",
+        "guidance": "# Survey\n\n## Overview\n\nFor apps about terrain and three dimensions: lidar, point clouds, elevation, site surveys, mining, construction progress and 3D scenes. The reader inspects a place precisely. Technical and quiet, with one bright signal for what was found.\n\n## Colors\n\nBlue-black surfaces with pale steel text and one lime in dark mode. Light mode is cool grey paper with a deep moss accent, a blue-black header and lime figures on it. Lime marks the finding and the selection, never a large area.\n\n## Typography\n\nOne sans, with the app title and the figures large and light. Panel and block titles are small capitals. State a measurement with its unit and its datum or method. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a floating panel of measurements over the scene, leaving the terrain visible for inspection.\n\n## Elevation & Depth\n\nHairline frames and no shadow in a docked layout. Floating panels are translucent with a blur, so the scene stays present behind them.\n\n## Shapes\n\nSmall corners on panels and blocks; chips stay fully round.\n\n## Components\n\n- **KPI:** measured quantities with units: area, volume, elevation range, point density.\n- **List:** survey areas, flights or features, with the date or the measure as the subtitle; `places` moves the camera between them.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nImagery or a dark gray basemap, and a Web Scene where height matters. Keep overlays thin so the surface reads.\n\n## Do's and Don'ts\n\n- Do let the scene fill the page.\n- Do give each measure its unit and method.\n- Don't fill a panel with lime.\n- Don't cover the terrain with opaque panels.",
+        "tokens": {
+          "light": {
+            "background": "#eef2f3",
+            "surface": "#f9fbfb",
+            "surfaceRaised": "#e1e7e9",
+            "foreground": "#0a1216",
+            "foregroundMuted": "#48555d",
+            "border": "#c5cfd4",
+            "accent": "#456b00",
+            "accentHover": "#3d5e00",
+            "accentActive": "#345100",
+            "accentLabel": "#ffffff",
+            "chrome": "#04090c",
+            "chromeText": "#ebeff2",
+            "chromeAccent": "#bcf053"
+          },
+          "dark": {
+            "background": "#04090c",
+            "surface": "#091015",
+            "surfaceRaised": "#111a1f",
+            "foreground": "#ebeff2",
+            "foregroundMuted": "#89949a",
+            "border": "#2a3439",
+            "accent": "#bcf053",
+            "accentHover": "#c4f268",
+            "accentActive": "#ccf47c",
+            "accentLabel": "#0f1703"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 15,
+            "titleSize": 30,
+            "lineHeight": 1.45,
+            "titleWeight": 300,
+            "titleLetterSpacing": -0.035
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 4,
+          "overlay": {
+            "opacity": 0.88,
+            "blur": 16
+          },
+          "chart": {
+            "light": [
+              "#456b00",
+              "#8160b5",
+              "#aa5f04",
+              "#3377be",
+              "#b4514e",
+              "#098777",
+              "#aa5182",
+              "#687686"
+            ],
+            "dark": [
+              "#bcf053",
+              "#ada3ff",
+              "#94911b",
+              "#59bbfb",
+              "#ed9c55",
+              "#29d5e4",
+              "#f98e88",
+              "#63c98e"
+            ]
+          },
+          "style": {
+            "titles": "caps",
+            "figures": "display"
+          }
+        }
+      },
+      "overrides": {
+        "light": {
+          "background": "#fbfaf7",
+          "surface": "#ffffff",
+          "surfaceRaised": "#ffffff",
+          "foreground": "#073a35",
+          "foregroundMuted": "#405854",
+          "border": "#cfd8d2",
+          "accent": "#895b16",
+          "accentHover": "#70480f",
+          "accentActive": "#59380b",
+          "accentLabel": "#ffffff",
+          "success": "#2f6b4f",
+          "warning": "#b78024",
+          "danger": "#b94b3d",
+          "info": "#3b6485",
+          "chrome": "#ffffff",
+          "chromeText": "#073a35",
+          "chromeAccent": "#895b16"
+        },
+        "dark": {
+          "background": "#082d2a",
+          "surface": "#103b36",
+          "surfaceRaised": "#164740",
+          "foreground": "#f5f4ed",
+          "foregroundMuted": "#bfd0c8",
+          "border": "#52716a",
+          "accent": "#d39b3a",
+          "accentHover": "#e4ae50",
+          "accentActive": "#b78024",
+          "accentLabel": "#082d2a",
+          "success": "#70b28a",
+          "warning": "#d39b3a",
+          "danger": "#e87968",
+          "info": "#79a8cc",
+          "chrome": "#082d2a",
+          "chromeText": "#f5f4ed",
+          "chromeAccent": "#d39b3a"
+        },
+        "typography": {
+          "fontFamily": "Segoe UI, Helvetica Neue, Arial, sans-serif",
+          "displayFamily": "Georgia, Times New Roman, serif",
+          "bodySize": 14,
+          "headingSize": 17,
+          "titleSize": 28,
+          "lineHeight": 1.35,
+          "titleWeight": 700,
+          "titleLineHeight": 1.05,
+          "titleLetterSpacing": 0.02
+        },
+        "spacing": {
+          "gap": 12,
+          "padding": 18
+        },
+        "radius": 4,
+        "overlay": {
+          "opacity": 0.8,
+          "blur": 14
+        },
+        "style": {
+          "panels": "card",
+          "edges": "hairline",
+          "depth": "flat",
+          "titles": "plain",
+          "figures": "plain",
+          "figureTone": "text"
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "height": "86px",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "het-kompas-logo"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "380px",
+        "title": "Model & simulatie",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "wind-simulation-controls",
+            "title": "IFC en windscenario"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "height": "112px",
+        "title": "Bookmarks",
+        "floatingAlignment": "full",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "scene-bookmark-carousel",
+            "title": "Locaties in de scene"
+          }
+        ]
+      }
+    },
+    "layoutMode": "floating",
+    "widgets": [
+      {
+        "id": "home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "bookmark-footer-floating",
+        "selector": "#app-region-footer",
+        "declarations": {
+          "background-color": "rgba(247, 251, 251, 0.58)",
+          "backdrop-filter": "blur(12px)",
+          "padding": "8px 16px",
+          "border-radius": "10px 10px 0 0",
+          "border": "1px solid rgba(197, 207, 212, 0.48)",
+          "box-shadow": "0 -6px 20px rgba(8, 20, 28, 0.10)"
+        }
+      },
+      {
+        "id": "bookmark-carousel-compact",
+        "selector": "#app-mount-scene-bookmark-carousel",
+        "declarations": {
+          "max-height": "64px",
+          "overflow": "hidden"
+        }
+      },
+      {
+        "id": "hide-bookmark-footer-title",
+        "selector": "#app-region-footer .app-region-title",
+        "declarations": {
+          "display": "none"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "ifc-wind-workflow",
+        "label": "IFC upload and placement workflow",
+        "bundlePath": "./runtime/behaviors/ifc-wind-workflow-4475b151bf8479c4.js",
+        "sourceSha256": "4475b151bf8479c477434468c0d799d972a83ed480262b6ca2e49303a7110ea9",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [
+          "wind-simulation-controls"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "capture-ifc-placement-click",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "capture-ifc-placement"
+          }
+        ],
+        "installedAt": "2026-12-02T12:12:48.635Z"
+      },
+      {
+        "id": "scene-bookmark-carousel",
+        "label": "Web scene bookmark carousel",
+        "bundlePath": "./runtime/behaviors/scene-bookmark-carousel-f7fec591226667ef.js",
+        "sourceSha256": "f7fec591226667efd8567c5cb79767df053880e5d32ab5961aeaf87eabae4da0",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [
+          "scene-bookmark-carousel"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T12:14:09.669Z"
+      },
+      {
+        "id": "het-kompas-logo",
+        "label": "Het Kompas header logo",
+        "bundlePath": "./runtime/behaviors/het-kompas-logo-b0ab8e8ea164a4f2.js",
+        "sourceSha256": "b0ab8e8ea164a4f219f7fc7c410631f585adf03a8be78f9b4c9c10c5b8d02d91",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [
+          "het-kompas-logo"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T12:40:01.342Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "470bd430-e02f-4cd6-b898-3df8a5b14ffd",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://esrinederland.maps.arcgis.com",
+      "mapId": "output-d3700e93-cea1-475c-aed6-f14e2e12812e",
+      "mapName": "New Conversation",
+      "viewMode": "3d",
+      "capturedAt": "2026-12-02T10:16:04.620Z",
+      "sourceItem": {
+        "itemId": "35651679429047a1a2a2c79698bce442",
+        "portalUrl": "https://esrinederland.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 35651679429047a1a2a2c79698bce442 at https://esrinederland.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}
