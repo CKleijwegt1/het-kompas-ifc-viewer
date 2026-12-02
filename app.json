@@ -170,17 +170,6 @@
       }
     },
     "layout": {
-      "header": {
-        "hidden": false,
-        "height": "86px",
-        "collapsed": false,
-        "blocks": [
-          {
-            "type": "customMount",
-            "id": "het-kompas-logo"
-          }
-        ]
-      },
       "left": {
         "hidden": false,
         "width": "380px",
@@ -302,20 +291,6 @@
         "ownedLayerIds": [],
         "interactions": [],
         "installedAt": "2026-12-02T12:14:09.669Z"
-      },
-      {
-        "id": "het-kompas-logo",
-        "label": "Het Kompas header logo",
-        "bundlePath": "./runtime/behaviors/het-kompas-logo-b0ab8e8ea164a4f2.js",
-        "sourceSha256": "b0ab8e8ea164a4f219f7fc7c410631f585adf03a8be78f9b4c9c10c5b8d02d91",
-        "modulePaths": [],
-        "config": {},
-        "mounts": [
-          "het-kompas-logo"
-        ],
-        "ownedLayerIds": [],
-        "interactions": [],
-        "installedAt": "2026-12-02T12:40:01.342Z"
       }
     ]
   },
